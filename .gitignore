@@ -1,0 +1,31 @@
+# Compiled Java bytecode & build output
+**/bin/
+*.class
+compile_errors.txt
+all_sources.txt
+main_sources.txt
+sources.txt
+
+# Eclipse IDE metadata & workspace state
+.metadata/
+**/.metadata/
+.settings/
+**/.settings/
+
+# VS Code settings
+.vscode/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Environment / local secrets
+.env
+*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini

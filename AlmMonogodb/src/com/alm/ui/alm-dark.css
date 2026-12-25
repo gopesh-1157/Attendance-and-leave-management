@@ -1,0 +1,374 @@
+/* alm-dark.css — Tailwind Slate dark mode for JavaFX */
+/* Palette: bg=#0f172a  card=#1e293b  input=#334155  border=#475569 */
+/*          text=#f8fafc  muted=#94a3b8  accent=#6366f1             */
+
+/* ── Root ───────────────────────────────────────────────────────────── */
+.root {
+    -fx-background-color: #0f172a;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 13px;
+}
+
+
+/* ── TableView ──────────────────────────────────────────────────────── */
+.table-view {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #475569 transparent transparent;
+    -fx-size: 35px;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #8b5cf6; /* Purple accent for headers */
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 10;
+}
+
+/* Rows and Cells */
+.table-row-cell {
+    -fx-background-color: #1e293b;
+    -fx-border-color: transparent transparent #334155 transparent;
+    -fx-text-fill: #f8fafc;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #0f172a;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #334155;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+}
+
+.table-cell {
+    -fx-text-fill: inherit;
+    -fx-padding: 8 10 8 10;
+}
+
+/* Table Placeholder */
+.table-view .placeholder .label {
+    -fx-text-fill: #94a3b8;
+}
+
+
+/* ── ComboBox ───────────────────────────────────────────────────────── */
+.combo-box {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+}
+
+.combo-box:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #f8fafc;
+    -fx-background-color: #334155;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #475569;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 12, 0, 0, 4);
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #f8fafc;
+    -fx-padding: 8 14;
+}
+
+.combo-box-popup .list-view .list-cell:hover,
+.combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: #334155;
+    -fx-text-fill: #e0e7ff;
+}
+
+.combo-box-popup .list-view .list-cell:selected,
+.combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+}
+
+
+/* ── DatePicker ─────────────────────────────────────────────────────── */
+.date-picker {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+}
+
+.date-picker:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f8fafc;
+}
+
+.date-picker-popup {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 12, 0, 0, 4);
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #334155;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #f8fafc;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .calendar-grid {
+    -fx-background-color: #1e293b;
+}
+
+.date-picker-popup .day-name-cell {
+    -fx-text-fill: #8b5cf6;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #f8fafc;
+    -fx-background-radius: 6;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #334155;
+}
+
+.date-picker-popup .today {
+    -fx-background-color: #f43f5e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.date-picker-popup .selected {
+    -fx-background-color: #10b981;
+    -fx-text-fill: #0f172a;
+    -fx-background-radius: 6;
+}
+
+
+/* ── TextField / TextArea ───────────────────────────────────────────── */
+.text-field, .text-area {
+    -fx-background-color: #334155;
+    -fx-text-fill: #f8fafc;
+    -fx-prompt-text-fill: #64748b;
+    -fx-background-radius: 8;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.text-area .content {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8;
+}
+
+
+/* ── Buttons ────────────────────────────────────────────────────────── */
+.button {
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.3), 8, 0, 0, 2);
+}
+
+
+/* ── Dialogs / Alerts ───────────────────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #475569;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #f8fafc;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #f8fafc;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #334155;
+    -fx-text-fill: #f8fafc;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #475569;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.25), 6, 0, 0, 2);
+}
+
+.dialog-pane .button-bar .button:focused {
+    -fx-border-color: #6366f1;
+    -fx-border-radius: 8;
+}
+
+
+/* ── ScrollPane ─────────────────────────────────────────────────────── */
+.scroll-pane {
+    -fx-background: #0f172a;
+    -fx-background-color: #0f172a;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #0f172a;
+}
+
+
+/* ── ScrollBar ──────────────────────────────────────────────────────── */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: #0f172a;
+    -fx-pref-width: 10;
+    -fx-pref-height: 10;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #475569;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #6366f1;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+
+/* ── TabPane ────────────────────────────────────────────────────────── */
+.tab-pane .tab-header-background {
+    -fx-background-color: #1e293b;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 8 18;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-weight: 600;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #334155;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #f8fafc;
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: #334155;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #0f172a;
+}
+
+
+/* ── ProgressIndicator ──────────────────────────────────────────────── */
+.progress-indicator .indicator {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.progress-indicator .percentage {
+    -fx-text-fill: #f8fafc;
+}
+
+
+/* ── CheckBox / RadioButton ─────────────────────────────────────────── */
+.check-box .box, .radio-button .radio {
+    -fx-background-color: #334155;
+    -fx-border-color: #475569;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.check-box:selected .box, .radio-button:selected .radio {
+    -fx-background-color: #6366f1;
+    -fx-border-color: #6366f1;
+}
+
+.check-box .mark {
+    -fx-background-color: white;
+}
+
+.radio-button .dot {
+    -fx-background-color: white;
+}
+
+.check-box .text, .radio-button .text {
+    -fx-fill: #f8fafc;
+}
+
+
+/* ── Tooltip ────────────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 12px;
+    -fx-background-radius: 8;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8;
+    -fx-padding: 8 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 8, 0, 0, 3);
+}
+

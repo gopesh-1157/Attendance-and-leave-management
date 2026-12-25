@@ -1,0 +1,386 @@
+/* alm-light.css — Tailwind Slate light mode for JavaFX */
+/* Palette: bg=#ffffff  card=#ffffff  input=#f1f5f9  border=#e2e8f0 */
+/*          text=#0f172a  muted=#64748b  accent=#6366f1             */
+
+/* ── Root ───────────────────────────────────────────────────────────── */
+.root {
+    -fx-background-color: #f8fafc;
+    -fx-font-family: 'Segoe UI', sans-serif;
+    -fx-font-size: 13px;
+}
+
+
+/* ── TableView ──────────────────────────────────────────────────────── */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #e2e8f0 transparent transparent;
+    -fx-size: 35px;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #64748b; /* Muted slate for professional header look */
+    -fx-font-size: 12px;
+    -fx-text-wrap: true;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 10;
+}
+
+/* Rows and Cells */
+.table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+    -fx-text-fill: #0f172a;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #eef2ff;
+    -fx-text-fill: #0f172a;
+}
+
+.table-cell {
+    -fx-text-fill: inherit;
+    -fx-padding: 8 10 8 10;
+}
+
+/* Table Placeholder */
+.table-view .placeholder .label {
+    -fx-text-fill: #64748b;
+}
+
+
+/* ── ComboBox ───────────────────────────────────────────────────────── */
+.combo-box {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+
+.combo-box:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #0f172a;
+    -fx-background-color: #f1f5f9;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 4);
+}
+
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 8 14;
+}
+
+.combo-box-popup .list-view .list-cell:hover,
+.combo-box-popup .list-view .list-cell:filled:hover {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #0f172a;
+}
+
+.combo-box-popup .list-view .list-cell:selected,
+.combo-box-popup .list-view .list-cell:filled:selected {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+}
+
+
+/* ── DatePicker ─────────────────────────────────────────────────────── */
+.date-picker {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+
+.date-picker:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: #0f172a;
+}
+
+.date-picker-popup {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 12, 0, 0, 4);
+}
+
+.date-picker-popup .month-year-pane {
+    -fx-background-color: #f1f5f9;
+}
+
+.date-picker-popup .month-year-pane .label {
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .calendar-grid {
+    -fx-background-color: #ffffff;
+}
+
+.date-picker-popup .day-name-cell {
+    -fx-text-fill: #8b5cf6;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup .day-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f172a;
+    -fx-background-radius: 6;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+.date-picker-popup .today {
+    -fx-background-color: #f43f5e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+}
+
+.date-picker-popup .selected {
+    -fx-background-color: #10b981;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+}
+
+
+/* ── TextField / TextArea ───────────────────────────────────────────── */
+.text-field, .text-area {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #0f172a;
+    -fx-prompt-text-fill: #64748b;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.35), 8, 0, 0, 0);
+}
+
+.text-area .content {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 8;
+}
+
+
+/* ── Buttons ────────────────────────────────────────────────────────── */
+.button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f172a;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 6 12;
+}
+
+.button:hover {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 4, 0, 0, 2);
+}
+
+.button:pressed {
+    -fx-background-color: #f1f5f9;
+}
+
+
+/* ── Dialogs / Alerts ───────────────────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #0f172a;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #0f172a;
+    -fx-background-radius: 8;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #e2e8f0;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.15), 6, 0, 0, 2);
+}
+
+.dialog-pane .button-bar .button:focused {
+    -fx-border-color: #6366f1;
+    -fx-border-radius: 8;
+}
+
+
+/* ── ScrollPane ─────────────────────────────────────────────────────── */
+.scroll-pane {
+    -fx-background: #f8fafc;
+    -fx-background-color: #f8fafc;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #f8fafc;
+}
+
+
+/* ── ScrollBar ──────────────────────────────────────────────────────── */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: #f8fafc;
+    -fx-pref-width: 10;
+    -fx-pref-height: 10;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cbd5e1;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+
+.scroll-bar .increment-button, .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+
+/* ── TabPane ────────────────────────────────────────────────────────── */
+.tab-pane .tab-header-background {
+    -fx-background-color: #f8fafc;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 8 18;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #64748b;
+    -fx-font-weight: 600;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #ffffff;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #0f172a;
+}
+
+.tab-pane .tab:hover {
+    -fx-background-color: #ffffff;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #ffffff;
+}
+
+
+/* ── ProgressIndicator ──────────────────────────────────────────────── */
+.progress-indicator .indicator {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.progress-indicator .percentage {
+    -fx-text-fill: #0f172a;
+}
+
+
+/* ── CheckBox / RadioButton ─────────────────────────────────────────── */
+.check-box .box, .radio-button .radio {
+    -fx-background-color: #f1f5f9;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.check-box:selected .box, .radio-button:selected .radio {
+    -fx-background-color: #6366f1;
+    -fx-border-color: #6366f1;
+}
+
+.check-box .mark {
+    -fx-background-color: white;
+}
+
+.radio-button .dot {
+    -fx-background-color: white;
+}
+
+.check-box .text, .radio-button .text {
+    -fx-fill: #0f172a;
+}
+
+
+/* ── Tooltip ────────────────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 12px;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-padding: 8 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 3);
+}
