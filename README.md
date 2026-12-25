@@ -65,13 +65,10 @@ A role-based desktop application built with **Java 23**, **JavaFX 23**, and **Mo
 ```text
 ALMmonogodb/
 ├── README.md
-├── .gitignore
 ├── salms_architecture_diagram.png     # Legacy conceptual architecture diagram
 └── AlmMonogodb/
     ├── .project
     ├── .classpath
-    ├── run.bat                        # Windows build & run script (Launcher)
-    ├── run_main.bat                   # Windows run script (Main)
     ├── NOTIFICATION_SYSTEM_DOCUMENTATION.md
     ├── class_diagram.md               # Earlier Swing/Marks design diagram
     └── src/
@@ -192,13 +189,9 @@ On startup, `ApplicationStartup` invokes `MongoIndexInitializer.createAll()` (id
 
 ### Option 1: Command Line (Windows)
 
-1. Update the local SDK and JAR paths in `AlmMonogodb\.classpath`, `AlmMonogodb\run.bat`, and `AlmMonogodb\run_main.bat` to match your machine.
+1. Update the local SDK and JAR paths in `AlmMonogodb\.classpath` to match your machine.
 2. Start MongoDB.
-3. Run from `AlmMonogodb\`:
-   ```bat
-   run.bat
-   ```
-   Or compile and launch `ApplicationStartup` directly:
+3. Compile and launch `ApplicationStartup` from `AlmMonogodb\`:
    ```bat
    cd AlmMonogodb
    javac --release 23 -d bin -cp "PATH_TO_JAVAFX_LIB\*;PATH_TO_DB_JARS\*;PATH_TO_SLF4J_JARS\*" <source-files>
@@ -282,7 +275,7 @@ For full details on notification procedures, business logic functions, service c
 
 ## Notes
 
-- **Entry point**: Prefer `com.alm.ApplicationStartup` over `Launcher.java` (note: `Launcher.java` currently has a stray `/` on line 3 before `public class Launcher` that should be removed before running `run.bat`).
+- **Entry point**: Prefer `com.alm.ApplicationStartup` over `Launcher.java` (note: `Launcher.java` currently has a stray `/` on line 3 before `public class Launcher` that should be removed before compiling it).
 - **Legacy design docs**: `AlmMonogodb/class_diagram.md` and `salms_architecture_diagram.png` reflect an earlier Java Swing prototype (including `MarksDAO` and `GpaCalculatorService`). The current source codebase uses **JavaFX 23** and focuses on attendance, leave/OD management, fines, timetables, notifications, analytics, and audit logs.
-- **Hardcoded local paths**: `AlmMonogodb/.classpath`, `AlmMonogodb/run.bat`, and `AlmMonogodb/run_main.bat` contain author-specific Windows paths that you will need to adjust for your local environment.
+- **Hardcoded local paths**: `AlmMonogodb/.classpath` contains author-specific Windows paths that you will need to adjust for your local environment.
 - **Security**: `PasswordUtil` includes a documented note recommending migration to `jBCrypt` or Spring Security Crypto for production deployments. Seeded passwords in `DBSeeder` are intended strictly for local development and testing.
